@@ -71,7 +71,7 @@ Evaluasi dilakukan menggunakan Accuracy, Precision, Recall, F1-Score, ROC-AUC, C
 1. Unduh atau clone repositori:
 
 ```bash
-git clone https://github.com/USERNAME/REPOSITORY.git
+git clone https://github.com/nurilmi-31/PerbandinganSVMBackpropagation.git
 ```
 
 2. Masuk ke direktori repositori:
